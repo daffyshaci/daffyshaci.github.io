@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larasana Studio — AI Film Director & Visual Storyteller</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Config for Custom Colors/Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Glassmorphism Effects & Background */
+        body {
+            background-color: #020617;
+            background-image: radial-gradient(circle at top right, rgba(14, 165, 233, 0.1), transparent 40%),
+                              radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.05), transparent 40%);
+            background-attachment: fixed;
+        }
+        
+        .glass-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0));
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #e2e8f0, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="h-full text-slate-50 antialiased selection:bg-cyan-500/30">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 glass-card border-b-0 border-slate-800/50">
+        <div class="mx-auto max-w-6xl px-6 flex items-center justify-between h-20">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full border border-slate-700 flex items-center justify-center bg-slate-900">
+                    <i data-lucide="aperture" class="w-4 h-4 text-cyan-400"></i>
+                </div>
+                <span class="text-lg font-bold tracking-tight">Larasana Studio</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">Philosophy</a>
+                <a href="#work" class="hover:text-cyan-400 transition-colors">Selected Films</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <span class="relative flex h-3 w-3">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                </span>
+                <span class="text-xs text-slate-400 uppercase tracking-widest hidden sm:block">Available for Projects</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <!-- Hero Section -->
+        <section class="mx-auto max-w-6xl px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            
+            <!-- Left: Main Image / Cinematic Placeholder -->
+            <div class="lg:col-span-5 relative rounded-[2rem] overflow-hidden border border-slate-800 h-[600px]">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1600&auto=format&fit=crop" alt="Cinematic Abstract" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-1000">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent"></div>
+                <div class="absolute left-6 bottom-6">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-400 bg-cyan-400/10 px-3 py-1 rounded-full border border-cyan-400/20">
+                        Visual Architect
+                    </span>
+                    <h2 class="mt-3 text-2xl font-semibold tracking-tight">Crafting the unseen.</h2>
+                </div>
+            </div>
+
+            <!-- Right: Profile & Bio -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                <!-- Name Card -->
+                <div class="glass-card rounded-[2rem] p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <p class="text-xs font-medium uppercase tracking-[0.2em] text-slate-500 mb-2">Founded by</p>
+                        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-gradient">Muhammad Khadafi</h1>
+                        <p class="text-lg text-slate-400 mt-2 font-medium">AI Film Director · Visual Storyteller</p>
+                    </div>
+                    <div class="w-16 h-16 rounded-full border-2 border-slate-700 overflow-hidden shrink-0">
+                        <!-- Ganti dengan foto profil Anda -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop" alt="Muhammad Khadafi" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Bio & Philosophy -->
+                <div class="glass-card rounded-[2rem] p-8 flex-1 flex flex-col justify-center">
+                    <p class="text-sm font-medium uppercase tracking-[0.2em] text-slate-500 mb-4">_Directive</p>
+                    <p class="text-lg md:text-xl leading-relaxed text-slate-300">
+                        I craft cinematic narratives at the intersection of human emotion and artificial intelligence. My work transcends traditional production boundaries—building immersive worlds, directing AI-generated films, and designing visual experiences that redefine modern storytelling.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mt-8">
+                        <div class="flex items-center gap-2 text-sm text-slate-400 bg-slate-900/50 px-4 py-2 rounded-full border border-slate-800">
+                            <i data-lucide="cpu" class="w-4 h-4 text-emerald-400"></i> AI Generation
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-slate-400 bg-slate-900/50 px-4 py-2 rounded-full border border-slate-800">
+                            <i data-lucide="film" class="w-4 h-4 text-fuchsia-400"></i> Cinematic Framing
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-slate-400 bg-slate-900/50 px-4 py-2 rounded-full border border-slate-800">
+                            <i data-lucide="waveform-lines" class="w-4 h-4 text-amber-400"></i> Sound Scoring
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Showcase Section -->
+        <section id="work" class="mx-auto max-w-6xl px-6 mt-32">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <p class="text-sm font-medium uppercase tracking-[0.2em] text-cyan-400 mb-2">_Exhibition</p>
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Selected Films</h2>
+                </div>
+                <button class="hidden md:flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white transition-colors">
+                    View full archive <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <!-- YouTube Video Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Video Card 1 -->
+                <article class="glass-card rounded-[2rem] p-4 flex flex-col gap-4 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-slate-950">
+                        <!-- GANTI SRC YOUTUBE DI BAWAH INI -->
+                        <iframe class="absolute top-0 left-0 w-full h-full" 
+                                src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=abcdefgh" 
+                                title="YouTube video player" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="px-2 pb-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-semibold tracking-tight text-slate-100 group-hover:text-cyan-400 transition-colors">Neon Horizon</h3>
+                                <p class="text-sm text-slate-500 mt-1">Sci-Fi Short • Midjourney & RunwayML</p>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-600">2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video Card 2 -->
+                <article class="glass-card rounded-[2rem] p-4 flex flex-col gap-4 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-slate-950">
+                        <!-- GANTI SRC YOUTUBE DI BAWAH INI -->
+                        <iframe class="absolute top-0 left-0 w-full h-full" 
+                                src="https://www.youtube.com/embed/tgbNymZ7vqY" 
+                                title="YouTube video player" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="px-2 pb-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-semibold tracking-tight text-slate-100 group-hover:text-cyan-400 transition-colors">Echoes of Silence</h3>
+                                <p class="text-sm text-slate-500 mt-1">Cinematic Drama • Sora AI & ElevenLabs</p>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-600">2025</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Process / Metrics Section -->
+        <section class="mx-auto max-w-6xl px-6 mt-32">
+            <div class="glass-card rounded-[2rem] p-8 md:p-12 border border-slate-800">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+                    <div>
+                        <h4 class="text-5xl font-bold text-slate-50 mb-2">40+</h4>
+                        <p class="text-sm uppercase tracking-[0.1em] text-slate-500">Narratives Directed</p>
+                    </div>
+                    <div>
+                        <h4 class="text-5xl font-bold text-slate-50 mb-2">10M+</h4>
+                        <p class="text-sm uppercase tracking-[0.1em] text-slate-500">Digital Impressions</p>
+                    </div>
+                    <div>
+                        <h4 class="text-5xl font-bold text-slate-50 mb-2">Global</h4>
+                        <p class="text-sm uppercase tracking-[0.1em] text-slate-500">Client Base & Agencies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Huge Footer / Contact -->
+        <section id="contact" class="mx-auto max-w-6xl px-6 mt-32">
+            <div class="flex flex-col items-center justify-center text-center gap-8 border-t border-slate-800 pt-20">
+                <p class="text-sm font-medium uppercase tracking-[0.2em] text-cyan-400">Initiate Protocol</p>
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Ready to build a new world?</h2>
+                
+                <a href="mailto:hello@larasana.studio" class="inline-flex items-center gap-3 bg-white text-slate-950 px-8 py-4 rounded-full font-bold text-lg hover:bg-cyan-400 hover:scale-105 transition-all duration-300">
+                    <i data-lucide="mail" class="w-5 h-5"></i> projects@larasana.studio
+                </a>
+            </div>
+
+            <!-- Massive Wordmark -->
+            <div class="mt-24 text-center overflow-hidden w-full">
+                <h1 class="text-[12vw] font-bold leading-none tracking-tighter text-slate-900 select-none">
+                    LARASANA
+                </h1>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-600 mt-8">
+                <p>&copy; 2026 Larasana Studio by Muhammad Khadafi. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-cyan-400 transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-cyan-400 transition-colors">YouTube</a>
+                    <a href="#" class="hover:text-cyan-400 transition-colors">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
